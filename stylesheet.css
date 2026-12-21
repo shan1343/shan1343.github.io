@@ -1,0 +1,192 @@
+/* Lato — latin normal 400 */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/S6uyw4BMUTPHjx4wXiWtFCc.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Lato — latin normal 700 */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --bg: #ffffff;
+  --bg-code: #f7f7f5;
+  --border: #e4e4e0;
+  --text: #000000;
+  --text-muted: #555555;
+  --accent: #1369bf;
+  --accent-hover: #a34e00;
+  --highlight-bg: #ffffd0;
+  --font-sans: 'Lato', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  --font-mono: 'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:focus,
+a:hover {
+  color: var(--accent-hover);
+  text-decoration: none;
+}
+
+h2 {
+  margin: 0;
+  font-weight: 400;
+  font-size: 22px;
+}
+
+.page {
+  width: 100%;
+  max-width: 816px;
+  margin: 0 auto;
+  padding: 8px;
+}
+
+.bio {
+  display: flex;
+  align-items: center;
+}
+
+.bio-text {
+  width: 63%;
+  padding: 2.5%;
+}
+
+.bio-photo {
+  width: 37%;
+  padding: 2.5%;
+}
+
+.bio-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.name {
+  padding-top: 20px;
+  margin: 0;
+  font-weight: 400;
+  font-size: 32px;
+  text-align: center;
+}
+
+.bio-links {
+  text-align: center;
+  color: var(--text-muted);
+}
+
+
+body { word-break: keep-all; overflow-wrap: anywhere; line-height: 1.56; }
+.bio-text p { margin: 12px 0; text-wrap: pretty; }
+.bio-links a, .paper-links a, .site-footer a { display: inline-block; padding: 2px 3px; }
+.bio-photo a { position: relative; display: block; border-radius: 50%; }
+.bio-photo .motion { position: absolute; inset: 0; aspect-ratio: 1; }
+::selection { background: #fff294; color: var(--text); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: .18em; }
+h2 { line-height: 1.35; margin: 38px 16px 12px; }
+.bio + section h2 { margin-top: 18px; }
+.papers > h3 { font-weight: 400; font-size: 17px; margin: 26px 16px 8px; }
+.papers > h2 + h3 { margin-top: 0; }
+.paper, .record { display: grid; grid-template-columns: 192px minmax(0,1fr); align-items: center; }
+.paper.highlighted { background: var(--highlight-bg); }
+.paper-media { padding: 16px; }
+.paper-info { padding: 12px 16px 12px 8px; }
+.papertitle { font-size: 15px; font-weight: 700; margin: 0; }
+.paper-venue, .paper-links, small { color: var(--text-muted); }
+.highlighted .paper-venue, .highlighted .paper-links { color: #57542c; }
+.paper-links a:first-child { padding-left: 0; }
+.paper-desc { margin: 7px 0 0; text-wrap: pretty; }
+small { display: block; font-size: 13px; margin-top: 4px; }
+.record { align-items: baseline; }
+.record .paper-venue { padding-left: 16px; }
+.record .paper-desc { margin-top: 3px; }
+.note { margin: 12px 16px 0; }
+.one { display: block; width: 100%; aspect-ratio: 1; position: relative; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.one img, .one video { display: block; height: 100%; width: 100%; object-fit: cover; }
+.two, .bio-photo .motion { pointer-events: none; opacity: 0; transition: opacity .17s ease-out; }
+.two { position: absolute; inset: 0; background: var(--bg); }
+.hover-active .two, .bio-photo.hover-active .motion { opacity: 1; }
+.teleop .one > img { object-position: right center; }
+.teleop .two { background: #12192b; }
+.simulation .two { background: #131e2a; }
+.wide .one { aspect-ratio: 16/9; }
+.reach .one { aspect-ratio: 4/3; }
+.simulation .one { aspect-ratio: 704/324; }
+.ax .one { aspect-ratio: 16/10; }
+.terminal .one { aspect-ratio: 2.1; }
+.terminal .one img, .wide .one img, .two img { object-fit: contain; }
+.portrait .one video { object-fit: contain; background: #141414; }
+.news { padding: 0 16px; }
+.news h2 { margin-inline: 0; }
+.news p { margin: 5px 0; display: grid; grid-template-columns: 76px 1fr; }
+.news p > span:first-child { color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.news .history { display: block; margin-top: 12px; }
+summary { color: var(--accent); cursor: pointer; padding: 6px 0; width: fit-content; }
+.site-footer { margin: 24px 16px 32px; text-align: right; color: var(--text-muted); }
+@media (max-width:640px) {
+  body { font-size: 15px; }
+  .page { padding: 0; }
+  .bio { flex-direction: column-reverse; }
+  .bio-photo { width: 148px; padding: 20px 0 0; }
+  .bio-text { width: 100%; padding: 8px 18px; }
+  .bio-text p { margin: 10px 0; }
+  .name { font-size: clamp(24px,7vw,28px); padding-top: 6px; }
+  h2, .papers > h3, .note { margin-inline: 18px; }
+  .paper, .record { display: flex; flex-direction: column; align-items: stretch; padding: 16px 18px; }
+  .paper-media { padding: 0; margin-bottom: 13px; }
+  .paper-info { padding: 0; }
+  .papertitle { font-size: 16px; }
+  .paper-venue { font-size: 14px; }
+  .record { padding-block: 12px; }
+  .record .paper-venue { padding: 0; }
+  .record .paper-venue:empty { display: none; }
+  .one { max-width: 420px; margin: auto; aspect-ratio: 16/10; }
+  .teleop .one { aspect-ratio: 2.4; }
+  .teleop .one > img { object-fit: contain; }
+  .portrait .one { aspect-ratio: 1; max-width: 270px; }
+  .news { padding-inline: 18px; }
+  .news p { margin: 9px 0; }
+  .bio-links, .site-footer { font-size: 14px; }
+  .bio-links a, .paper-links a, .site-footer a { padding-block: 6px; }
+  .paper-desc { margin-top: 5px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .two, .bio-photo .motion { transition: none; }
+}
